@@ -174,6 +174,7 @@ workers to adopt digital tools. Focused on digital-health, EMR/DHIS2 implementat
 - Built/maintained small business websites and digital workflows (HTML/CSS/CMS); on-page SEO; basic APIs.
 - Configured Paystack payment APIs on more than one system so they could collect payments from different channels, including M-Pesa STK push. (*Not Stripe. Do not upgrade this to Stripe console admin.*)
 - Supported CRM setup (HubSpot/Salesforce concepts) and delivered remote user training.
+- **Odoo (stated 2026-10-23):** Administered Odoo for GCDI, a private community organisation, and integrated it into their systems for HR work. Project-based, not PATH. Do not invent modules, user counts, dates, or a telematics claim. Do not call this Odoo development.
 
 ---
 
@@ -189,6 +190,7 @@ workers to adopt digital tools. Focused on digital-health, EMR/DHIS2 implementat
 - **Security:** firewalls (FortiGate, Cisco Meraki MX, MikroTik), endpoint protection/EDR, MFA, IAM, patch management, security-awareness training, vulnerability reporting; cybersecurity & digital forensics foundation
 - **Facilities & Comms Systems:** IP telephony/VoIP (3CX), CCTV & surveillance, access control, AV / conference-room setups
 - **Payments (project-based):** Paystack API, M-Pesa STK push, multi-channel collection. *Not Stripe production.*
+- **Odoo (project-based, stated 2026-10-23):** HR administration and integration for GCDI, a private community organisation. *Not PATH. Not a telematics console.*
 - **Application engineering (project-based):** React, Next.js, TypeScript, Node.js/Express, REST APIs, Flutter (web and mobile application surfaces). Systems internals / assembly-level computer architecture used for crash and performance diagnosis. *Not a firmware or compiler job. Do not list HTML/CSS as the story.*
 - **Leadership & Delivery:** team mentoring, sole/main IT point of contact, project delivery (network setup & migration), vendor/ISP management, IT budgeting, IT asset & software-license management, training/capacity building, SOPs/documentation
 
