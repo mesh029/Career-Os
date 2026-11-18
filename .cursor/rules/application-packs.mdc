@@ -46,6 +46,23 @@ Every time a CV or cover letter is built or updated, the reply ends with the abs
 
 For every BruntWork application, build the voice recording, video introduction and technical check from `applications/BruntWork_Recording_Templates.md`. Keep the three-line template's fixed phrases ("I have built my career in", "I take pride in", "I look forward to showing how I can be of value to your company") for both the voice and the video. Keep the video to 30 to 45 seconds. No colons in spoken scripts. Put the client's hours in Kenya time in the pack.
 
+## Role titles on a tailored CV
+
+Use one bold title per job. Do not put a second title on the line underneath.
+
+Use the official PATH title when it already fits: Health Informatics / HMIS Officer, ICT Associate, or ICT Intern.
+
+When that official title would read as the wrong job, replace the bold line with the work the application is hiring. Keep one title. Dates stay the real dates. The HR title stays available if a reference check calls PATH. Do not invent a title he did not agree.
+
+## ISP and connectivity CVs (saved 18 Nov 2026)
+
+When the job is ISP customer support, wireless support, or the same desk at a US or other ISP:
+
+- Avitech Solutions, Nairobi: **Network Support Engineer**. Customer service that is down, slow, or breaking up on a call. Router, wireless link, VoIP, then escalation with the test and the time. The company is an ISP with its own network. Its site describes the market as East and Central Africa. Do not call it a large international carrier. Do not add countries he has not named. Dates are not on file. Do not invent them.
+- PATH, Mar 2025 to Present: one line, **Network Engineer**, with the connectivity work (including SIM links set in place of cable, and Proxmox). Do not also print Health Informatics / HMIS Officer on that CV.
+- Leave ICT Associate and ICT Intern off that CV.
+- SIM and APN work stays on the PATH Network Engineer role unless he says he did it at Avitech.
+
 ## Tone on tools and gaps
 
 Never write "I have not used", "I haven't", "no experience with" or similar in a CV or cover letter. Frame an unfamiliar tool by the job it does and the systems Meshack already runs ("X sits in the same family as..."; "X exists for jobs I already do every day"). Do not claim hands-on use of a tool he has not used. Gaps are handled in `Application_Intelligence.md` for interview prep only.

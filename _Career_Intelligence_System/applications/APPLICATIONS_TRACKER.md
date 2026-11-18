@@ -1,7 +1,7 @@
 # Applications Tracker — Meshack Ariri
 
 *Governed by `00_SYSTEM_PROMPT.md`. Update the Status column as you apply / hear back.*
-*Last updated: 2026-11-17*
+*Last updated: 2026-11-18*
 
 ## ATS scoring key
 
@@ -22,6 +22,9 @@
 
 | Priority | Role / Employer | Format | Keywords | Quals | Experience | Human | **Apply** | Deadline | How to apply | Status |
 |---:|---|---:|---:|---:|---:|---:|---:|---|---|---|
+| 26 | **ISP Technical and Customer Support Specialist — BruntWork** (WFH, US Pacific and Texas hours) | 96% | 90% | 92% | 88% | 82% | **~90%** | Not stated | BruntWork Apply button. Assessment, technical check, voice recording | **Apply if nights and weekends are acceptable.** Pack in `applications/BruntWork ISP Technical and Customer Support Specialist/`. Training 7:00 PM–4:00 AM Kenya. Pay set after the assessment. Do not go under KES 105,000 plus medical and house allowance. SIM/APN and Proxmox are facility work, not an ISP job. No fee |
+| 25 | **ICT Support Personnel — Mudasa Academy** (Kisumu and Vihiga) | 98% | 97% | 96% | 90% | 88% | **~94%** | **20 Nov 2026** | Email hrmanagermudasa@outlook.com | **Apply today.** Pack in `applications/Mudasa Academy ICT Support Personnel/`. He lives in Kisumu. Attach certificates himself. No teaching claim |
+| 24 | **IT Assistant — Action Against Hunger** (Nairobi office and bases) | 98% | 93% | 92% | 88% | 86% | **~91%** | **23 Dec 2026** | https://www.actionagainsthunger.org/careers/ | **Apply.** Pack in `applications/Action Against Hunger IT Assistant/`. Kisumu, will work in Nairobi and travel to bases. Driving licence. No radio or satellite claim |
 | 23 | **IT Supervisor — Twyford Tile** (Kajiado factory, listed Nairobi) | 98% | 90% | 68% | 78% | 74% | **~82%** | Not stated | Twyford Tile on LinkedIn | **Apply if he can explain coordination.** Pack in `applications/Twyford Tile IT Supervisor/`. About 3.5 years. Coaching, not a supervisor title. No SAP claim. Salary if forced: KES 180,000 gross |
 | 22 | **IT Officer — Ignite Energy Access** (Nairobi, full time, first line) | 98% | 94% | 94% | 90% | 86% | **~93%** | **27 Nov 2026** | Email hrkenya@igniteaccess.com, subject IT Officer | **Apply.** Pack in `applications/Ignite Energy Access IT Officer/`. Kisumu, will work in Nairobi. VoIP/Freshdesk, not their call-centre product. No solar-app claim |
 | 21 | **IT Support Associate — Food4Education** (Nairobi, on site, fixed term, about 40% field) | 98% | 96% | 90% | 94% | 92% | **~94%** | Not stated | https://food4education.org/careers/ | **Apply.** Pack in `applications/Food4Education IT Support Associate/`. Kisumu, will be based in Nairobi. macOS framed as the same device setup, not a Mac fleet. No Tap2Eat claim. Salary if forced: KES 150,000 gross |
