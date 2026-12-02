@@ -8,23 +8,29 @@
 ## CANONICAL FACTS (do not contradict anywhere)
 
 - **Name:** Meshack Ariri
+- **Date of birth:** 29/12/2000  ·  **Nationality:** Kenyan *(stated 19 Nov 2026)*
 - **Email:** aririmeshack@gmail.com  ·  **Phone:** +254 741 174 779
 - **Location:** Kisumu, Kenya (open to relocate / remote-friendly)
 - **Languages:** English, Swahili, Dholuo
 - **LinkedIn:** linkedin.com/in/meshack-ariri  ·  **Portfolio:** meshreallycodes.online  ·  **GitHub:** _add link_
-- **Employer:** **PATH** (write as "PATH" — NOT "Program Appropriate for Technology in Health")
+- **Employer:** **Avitech Solutions** from October 2026 (current). PATH ended 30 September 2026. Write PATH as "PATH", not "Program Appropriate for Technology in Health".
 
 ### Canonical employment timeline (USE THIS EVERYWHERE)
 | Role | Dates | Location |
 |---|---|---|
-| Health Informatics / HMIS Officer | **Mar 2025 – Present** | Kisumu/Nyamira, Kenya (Hybrid) |
+| Network Engineer Consultant, Avitech Solutions | **Oct 2026 – Present** | Remote, Kenya |
+| Health Informatics / HMIS Officer | **Mar 2025 – 30 Sep 2026** | Kisumu/Nyamira, Kenya (Hybrid) |
 | ICT Associate | **Jan 2024 – Mar 2025** | Kisumu, Kenya |
 | ICT Intern | **Apr 2023 – Dec 2023** | Homa Bay, Kenya |
-
-On a tailored CV, one bold title per job. Do not print a second title under it. Use the official title from this table when it already fits. When it would read as the wrong job, replace that bold line with the title agreed for that kind of application. Dates do not change. The HR title remains what a PATH reference check will hear.
-
-ISP and connectivity CVs, agreed 18 Nov 2026: Avitech Solutions is **Network Support Engineer** (customer line down, slow, or breaking up; router, wireless, VoIP, escalation). PATH Mar 2025 to Present is **Network Engineer** only. Leave ICT Associate and ICT Intern off that CV. Do not invent Avitech dates. Do not call Avitech a large international carrier.
 | IT Assistant, IRS campaign (short-term) | **2023, one campaign (~2 months), before PATH** | Homa Bay County, Kenya |
+
+PATH employment ended **30 September 2026** (stated 19 Nov 2026). Do not write it as current. Avitech starts the month after. Do not invent a day in October.
+
+On a tailored CV, one bold title per job. Do not print a second title under it. Use the official title from this table when it already fits. When it would read as the wrong job, replace that bold line with the title agreed for that kind of application. Dates do not change.
+
+World Bank IT Systems Support Analyst CV, agreed 19 Nov 2026: March 2025 to 30 September 2026 is **Health Informatics / HMIS Officer**, not consultant. Then Avitech Solutions, October 2026 to present, **Network Engineer Consultant**. January 2024 to March 2025 stays **ICT Associate**. April 2023 to December 2023 stays **ICT Intern**. Do not write five years.
+
+ISP and connectivity CVs: Avitech is the current ISP seat, title **Network Engineer Consultant**. Do not call Avitech a large international carrier.
 
 > **IRS campaign:** write it as "IT Assistant · Indoor Residual Spraying (IRS) Campaign · Homa Bay County · 2023".
 > No employer name. Tool on record: **ODK / Kobo Collect**. It is **one campaign**, not "1 year of IRS".
@@ -53,7 +59,7 @@ Use these on INGO / education / AGYW / MIS / field-programme CVs. They are **wor
 Zambia ECD learning touchpoints: use only if the pack needs multi-country; do not attach them to Nuru ya Mtoto.
 
 ### Education
-- **BSc, Applied Computing** — KCA University, Nairobi — **Nov 2023**
+- **BSc, Applied Computing** — KCA University, Nairobi — **16 November 2023**
 - **Specialization: Cybersecurity & Digital Forensics**
 - Coursework: Ethical Hacking, Digital Forensics, Data Protection, Cloud Computing, System Analysis & Design, Artificial Intelligence
 - Capstone: Designed & implemented a secure office network (VLANs, Active Directory, backup/DR) simulating real-world IT administration.
@@ -93,11 +99,15 @@ Zambia ECD learning touchpoints: use only if the pack needs multi-country; do no
 - As Health Informatics / HMIS Officer he replaced cabling inside facilities with ISP-supplied SIMs in routers. He set the APNs so the SIM links behaved as a local network. No site count or uptime figure. Do not invent them. This SIM work stays on the PATH officer role unless he says he did it at Avitech.
 - He virtualised servers and network controllers on Proxmox, several servers in one environment. No server count. Do not invent one.
 
-### Avitech Solutions (stated by Meshack 2026-11-18)
-- Real company: Avitech Solutions Ltd, Nairobi ISP, own network AS329497. Not a large international carrier. Do not write it as one.
-- He worked there on customer ISP faults. Title to use when a CV needs that work: **Network Support Engineer**. Customer lines that were down or slow, routers, wireless links, VoIP, then escalation. Not fibre design, not PON, not BGP, not the NOC, unless he says so.
-- Dates were not given. Do not invent a start or end, and do not drop this into the PATH ICT Associate dates to fill a gap.
-- Saved for future ISP and connectivity CVs (18 Nov 2026): this is the ISP block. PATH Mar 2025 to Present on that same CV is Network Engineer only. ICT Associate and ICT Intern stay off. Bullets already used: phone and ticket; service down, slow, or a call breaking up; test at the router and on the customer device; wireless signal, distance, and a crowded access point; wireless backhaul signal and access settings; VoIP separated from a line fault; escalate with the time, both speeds, and whether one customer or several were affected; update the customer and leave a note. Do not add fibre design, PON, BGP, the NOC, or a country he has not named.
+### Avitech Solutions (stated by Meshack 2026-11-18, dates and title updated 2026-11-19)
+- Real company: Avitech Solutions Ltd, Nairobi ISP, own network AS329497. Cloud services for clients, home network installation, and customer-premises equipment. Not a large international carrier. Do not write it as one. Do not write that it is a friend's company.
+- **Network Engineer Consultant, October 2026 to present, remote from Kisumu.** The company is in Nairobi. Started after PATH ended on 30 September 2026. Ticketing, customer lines that are down or slow, routers, wireless links, VoIP, home network installs, and the equipment installed at the customer premises. No customer count. Not fibre design, not PON, not BGP, not the NOC, unless he says so.
+- Do not drop this into the PATH dates. PATH Mar 2025 to 30 Sep 2026 stays Health Informatics / HMIS Officer unless a pack agrees another single title.
+- Avitech also takes support contracts for ISP-related issues from clients outside Kenya, so his queue includes international ISP work (stated 26 Nov 2026). No countries or client names on file. Do not add them.
+
+### EITI Africa (stated by Meshack 2026-11-25)
+- Separate from Avitech. He takes on special projects with EITI Africa (Nairobi, Bram Ayoo) as a contractor on a need basis. Avitech stays his employer.
+- No project names, dates, or client names on file. Do not invent them. Not on the CV employment record.
 
 ### Project coordination facts (confirmed by Meshack 2026-10-08)
 - Planned the KenyaEMR rollout schedule and kept the per-facility tracker (done / pending / issues).

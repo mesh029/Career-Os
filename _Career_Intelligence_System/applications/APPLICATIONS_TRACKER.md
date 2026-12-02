@@ -1,7 +1,7 @@
 # Applications Tracker — Meshack Ariri
 
 *Governed by `00_SYSTEM_PROMPT.md`. Update the Status column as you apply / hear back.*
-*Last updated: 2026-11-18*
+*Last updated: 2026-12-01*
 
 ## ATS scoring key
 
@@ -22,6 +22,7 @@
 
 | Priority | Role / Employer | Format | Keywords | Quals | Experience | Human | **Apply** | Deadline | How to apply | Status |
 |---:|---|---:|---:|---:|---:|---:|---:|---|---|---|
+| 27 | **IT Systems Officer — via Mugo** (fund / subsidiaries brief, unnamed client) | 98% | 90% | 88% | 86% | 80% | **~88%** | Not stated | Through Mugo | **Send via Mugo.** Pack in `applications/Mugo IT Systems Officer/`. No Africa-wide claim. No SharePoint development claim. No quarterly billing claim. PATH title: Health Informatics / HMIS Officer; CV angle servers + infrastructure |
 | 26 | **ISP Technical and Customer Support Specialist — BruntWork** (WFH, US Pacific and Texas hours) | 96% | 90% | 92% | 88% | 82% | **~90%** | Not stated | BruntWork Apply button. Assessment, technical check, voice recording | **Apply if nights and weekends are acceptable.** Pack in `applications/BruntWork ISP Technical and Customer Support Specialist/`. Training 7:00 PM–4:00 AM Kenya. Pay set after the assessment. Do not go under KES 105,000 plus medical and house allowance. SIM/APN and Proxmox are facility work, not an ISP job. No fee |
 | 25 | **ICT Support Personnel — Mudasa Academy** (Kisumu and Vihiga) | 98% | 97% | 96% | 90% | 88% | **~94%** | **20 Nov 2026** | Email hrmanagermudasa@outlook.com | **Apply today.** Pack in `applications/Mudasa Academy ICT Support Personnel/`. He lives in Kisumu. Attach certificates himself. No teaching claim |
 | 24 | **IT Assistant — Action Against Hunger** (Nairobi office and bases) | 98% | 93% | 92% | 88% | 86% | **~91%** | **23 Dec 2026** | https://www.actionagainsthunger.org/careers/ | **Apply.** Pack in `applications/Action Against Hunger IT Assistant/`. Kisumu, will work in Nairobi and travel to bases. Driving licence. No radio or satellite claim |
