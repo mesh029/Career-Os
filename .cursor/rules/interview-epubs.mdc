@@ -1,0 +1,38 @@
+---
+description: How to write and build interview prep EPUBs (smart spoken answers, clean layout). Use whenever Meshack asks for interview prep as an EPUB or a story-form prep book.
+globs: "**/interview_epub*/**"
+alwaysApply: false
+---
+
+# Interview prep EPUBs
+
+## Build
+- Copy `_Career_Intelligence_System/prep/interview_epub/build_epub.py` into the pack as `interview_epub_build/build_epub.py`. Do not edit it.
+- Write the content in `interview_epub_build/chapters.py`: `OUT_NAME`, `BOOK_ID`, `TITLE`, `TITLE_LINES`, `CHAPTERS`. Items are `("p", text)`, `("scene", text)`, `("qa", question, answer, why)`. Example: the BruntWork ISP pack.
+- Output lands in the pack: `Meshack Ariri <Employer> Interview Prep.epub`. Run `python3 build_epub.py` from the build folder.
+- Check the printed report: long dashes 0, no "long answer" lines (over 95 words). The only list in the book is the table of contents.
+- End the reply with the absolute path of the EPUB.
+
+## Shape (about 8 chapters and 20 to 25 questions, roughly 3,000 words; when he asks for comprehensive, 10 chapters and about 40 questions)
+1. Before You Join: two or three paragraphs with the framing that must not slip (employer, contractor or agency route, honest years).
+2. Opening: tell me about yourself, why this role, current work.
+3. People, 4. The technical desk, 5. Control (vendors, security, assets, priorities), 6. Hard questions, 7. Questions and close, 8. The night before.
+- One italic scene line at the top of a chapter. No more story than that.
+
+## Each question
+- `qa(question, answer, why)`. The answer is one spoken paragraph, about a minute, five lines on a reader. The why is one paragraph on the reasoning, so he can say it in his own words.
+- Paragraphs only. No bullet lists, hooks, cards, maps, or label clutter inside chapters.
+- End each answer with one line that shows judgement, not a summary. Examples that worked:
+  - "Senior people don't need me to be fast as much as they need me to be predictable."
+  - "Their deadline comes before my curiosity about the root cause."
+  - "People work around security when it's painful, so making it less painful is part of protecting the system."
+- Use scenario questions from the job description ("fifteen minutes before a videoconference...") rather than "describe your experience with X".
+- Cover every duty in the job description without listing them.
+
+## Truth rules
+- Facts come from `resumes/00_Master_Resume.md`. Do not invent incidents, project names, counts, or results. Present a method as a method ("I start from the tickets"), not as a past event.
+- Never "I have not used X". Frame a tool by the job it does and what he already runs.
+- Employer and contractor relationships go in separate sentences (for example, Avitech is the employer; EITI is need-basis contract work).
+- Say the true years. Do not round up to a minimum.
+- Rate: point to whoever holds the contract. Give the floor in the why, not in the answer.
+- Plain sentences. No long dashes, no arrow chains, no jargon he would not say aloud.
